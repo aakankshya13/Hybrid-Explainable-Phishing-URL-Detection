@@ -1,0 +1,21 @@
+sources:
+  openphish:
+    url: "https://openphish.com/feed.txt"
+    type: "phishing"
+    label: 1
+    label_quality: "feed_reported"
+  urlhaus:
+    url: "https://urlhaus.abuse.ch/downloads/csv_recent/"
+    type: "malicious_url"
+    label: 1
+    label_quality: "feed_reported_malicious_not_phishing_specific"
+  tranco:
+    url: "https://tranco-list.eu/top-1m.csv.zip"
+    type: "ranked_domain"
+    label: 0
+    label_quality: "weak_benign_proxy"
+  phishtank:
+    url: ""
+    type: "phishing"
+    label: 1
+    label_quality: "feed_verified"

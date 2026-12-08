@@ -1,0 +1,53 @@
+{
+  "experiment": "Hybrid phishing detection ablation study",
+  "evaluation_dataset": "Cleaned PhiUSIIL",
+  "split_method": "GroupShuffleSplit by registered domain",
+  "threshold": 0.5,
+  "results": [
+    {
+      "model": "url_text_sgd",
+      "accuracy": 0.9936270435023552,
+      "precision": 1.0,
+      "recall": 0.9850716461131359,
+      "f1": 0.9924796901330516,
+      "false_positive_rate": 0.0,
+      "roc_auc": 0.9975089294801027,
+      "f1_improvement_vs_url_text": 0.0
+    },
+    {
+      "model": "domain_extra_trees",
+      "accuracy": 0.9799433041328304,
+      "precision": 0.9990587743149969,
+      "recall": 0.9539168206101153,
+      "f1": 0.9759660817817281,
+      "false_positive_rate": 0.000669443617970842,
+      "roc_auc": 0.9979902495665723,
+      "f1_improvement_vs_url_text": -0.01651360835132354
+    },
+    {
+      "model": "simple_average",
+      "accuracy": 0.9948845834132617,
+      "precision": 0.9999494719822142,
+      "recall": 0.9880673024115033,
+      "f1": 0.9939728779507785,
+      "false_positive_rate": 3.719131210949122e-05,
+      "roc_auc": 0.998634377504597,
+      "f1_improvement_vs_url_text": 0.0014931878177268931
+    },
+    {
+      "model": "confidence_aware_fusion",
+      "accuracy": 0.9948845834132617,
+      "precision": 0.9999494719822142,
+      "recall": 0.9880673024115033,
+      "f1": 0.9939728779507785,
+      "false_positive_rate": 3.719131210949122e-05,
+      "roc_auc": 0.9986123159948274,
+      "f1_improvement_vs_url_text": 0.0014931878177268931
+    }
+  ],
+  "interpretation": [
+    "Individual branches are compared with two fusion methods.",
+    "Fusion performance is evaluated on the same holdout set.",
+    "Confidence-aware fusion is experimental and is not shown to outperform simple averaging in these results."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "experiment": "Independent OpenPhish hybrid challenge evaluation",
+  "dataset": "OpenPhish",
+  "evaluated_urls": 110,
+  "previously_seen_domains_removed": true,
+  "dns_enabled": false,
+  "threshold": 0.5,
+  "evaluation_type": "Phishing-only detection test",
+  "limitations": [
+    "OpenPhish contains phishing-only examples.",
+    "False-positive rate and specificity cannot be calculated.",
+    "This is not a complete binary classification benchmark."
+  ],
+  "results": {
+    "url_text_sgd": {
+      "detected_phishing": 108,
+      "missed_phishing": 2,
+      "detection_rate": 0.9818181818181818,
+      "mean_phishing_score": 0.9407351984057497,
+      "minimum_phishing_score": 0.04241381959307308,
+      "maximum_phishing_score": 0.9999495008061424
+    },
+    "domain_extra_trees": {
+      "detected_phishing": 106,
+      "missed_phishing": 4,
+      "detection_rate": 0.9636363636363636,
+      "mean_phishing_score": 0.9316466193903247,
+      "minimum_phishing_score": 0.344448197369931,
+      "maximum_phishing_score": 1.0
+    },
+    "simple_average": {
+      "detected_phishing": 109,
+      "missed_phishing": 1,
+      "detection_rate": 0.990909090909091,
+      "mean_phishing_score": 0.9361909088980372,
+      "minimum_phishing_score": 0.19343100848150202,
+      "maximum_phishing_score": 0.9999747504030712
+    },
+    "confidence_aware_fusion": {
+      "detected_phishing": 109,
+      "missed_phishing": 1,
+      "detection_rate": 0.990909090909091,
+      "mean_phishing_score": 0.9401260087759747,
+      "minimum_phishing_score": 0.16515544671359048,
+      "maximum_phishing_score": 0.9999747510406296
+    }
+  }
+}

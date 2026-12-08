@@ -1,0 +1,87 @@
+Domain-grouped PhiUSIIL holdout
+
+              precision    recall  f1-score   support
+
+           0       0.99      1.00      1.00     26888
+           1       1.00      0.99      0.99     20029
+
+    accuracy                           0.99     46917
+   macro avg       1.00      0.99      0.99     46917
+weighted avg       0.99      0.99      0.99     46917
+
+
+Metrics:
+{
+  "url_text_sgd": {
+    "accuracy": 0.9936270435023552,
+    "precision": 1.0,
+    "recall": 0.9850716461131359,
+    "f1": 0.9924796901330516,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        26888,
+        0
+      ],
+      [
+        299,
+        19730
+      ]
+    ],
+    "roc_auc": 0.9975089294801027
+  },
+  "domain_extra_trees": {
+    "accuracy": 0.9799433041328304,
+    "precision": 0.9990587743149969,
+    "recall": 0.9539168206101153,
+    "f1": 0.9759660817817281,
+    "false_positive_rate": 0.000669443617970842,
+    "confusion_matrix": [
+      [
+        26870,
+        18
+      ],
+      [
+        923,
+        19106
+      ]
+    ],
+    "roc_auc": 0.9979902495665723
+  },
+  "simple_average": {
+    "accuracy": 0.9948845834132617,
+    "precision": 0.9999494719822142,
+    "recall": 0.9880673024115033,
+    "f1": 0.9939728779507785,
+    "false_positive_rate": 3.719131210949122e-05,
+    "confusion_matrix": [
+      [
+        26887,
+        1
+      ],
+      [
+        239,
+        19790
+      ]
+    ],
+    "roc_auc": 0.998634377504597
+  },
+  "confidence_aware_fusion": {
+    "accuracy": 0.9948845834132617,
+    "precision": 0.9999494719822142,
+    "recall": 0.9880673024115033,
+    "f1": 0.9939728779507785,
+    "false_positive_rate": 3.719131210949122e-05,
+    "confusion_matrix": [
+      [
+        26887,
+        1
+      ],
+      [
+        239,
+        19790
+      ]
+    ],
+    "roc_auc": 0.9986123159948274
+  }
+}

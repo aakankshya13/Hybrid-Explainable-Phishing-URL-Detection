@@ -1,0 +1,252 @@
+{
+  "url": "http://secure-login-account-verify.example.com/login",
+  "url_text_explanation": {
+    "explained_branch": "Character-level TF-IDF + SGD URL-text branch",
+    "branch_phishing_score": 0.997733,
+    "decision_score": 6.086997,
+    "intercept": 1.912228556596385,
+    "top_character_ngram_contributions": [
+      {
+        "character_ngram": "om/",
+        "tfidf_value": 0.05261620879173279,
+        "coefficient": 4.466154098510742,
+        "decision_score_contribution": 0.2349921017885208,
+        "direction": "pushes towards phishing"
+      },
+      {
+        "character_ngram": "com/",
+        "tfidf_value": 0.05262482911348343,
+        "coefficient": 4.464614391326904,
+        "decision_score_contribution": 0.23494957387447357,
+        "direction": "pushes towards phishing"
+      },
+      {
+        "character_ngram": ".com/",
+        "tfidf_value": 0.052649859338998795,
+        "coefficient": 4.457435607910156,
+        "decision_score_contribution": 0.23468336462974548,
+        "direction": "pushes towards phishing"
+      },
+      {
+        "character_ngram": "p://",
+        "tfidf_value": 0.03984895348548889,
+        "coefficient": 5.402703762054443,
+        "decision_score_contribution": 0.2152920961380005,
+        "direction": "pushes towards phishing"
+      },
+      {
+        "character_ngram": "tp://",
+        "tfidf_value": 0.03984895348548889,
+        "coefficient": 5.402703762054443,
+        "decision_score_contribution": 0.2152920961380005,
+        "direction": "pushes towards phishing"
+      },
+      {
+        "character_ngram": "http:",
+        "tfidf_value": 0.03984856978058815,
+        "coefficient": 5.402709484100342,
+        "decision_score_contribution": 0.21529024839401245,
+        "direction": "pushes towards phishing"
+      },
+      {
+        "character_ngram": "p:/",
+        "tfidf_value": 0.03984856978058815,
+        "coefficient": 5.402709484100342,
+        "decision_score_contribution": 0.21529024839401245,
+        "direction": "pushes towards phishing"
+      },
+      {
+        "character_ngram": "tp:",
+        "tfidf_value": 0.03984856978058815,
+        "coefficient": 5.402709484100342,
+        "decision_score_contribution": 0.21529024839401245,
+        "direction": "pushes towards phishing"
+      },
+      {
+        "character_ngram": "tp:/",
+        "tfidf_value": 0.03984856978058815,
+        "coefficient": 5.402709484100342,
+        "decision_score_contribution": 0.21529024839401245,
+        "direction": "pushes towards phishing"
+      },
+      {
+        "character_ngram": "ttp:",
+        "tfidf_value": 0.03984856978058815,
+        "coefficient": 5.402709484100342,
+        "decision_score_contribution": 0.21529024839401245,
+        "direction": "pushes towards phishing"
+      }
+    ],
+    "interpretation_note": "Each contribution is TF-IDF value multiplied by the learned SGD coefficient. Positive values push the SGD decision score towards phishing class 1; negative values push it towards legitimate class 0. These contributions add to the model decision score (before the probability transformation); they are not percentage-point changes in the final hybrid risk."
+  },
+  "structured_feature_explanation": {
+    "explained_branch": "ExtraTrees structured-feature branch",
+    "branch_phishing_score": 0.984804,
+    "top_feature_contributions": [
+      {
+        "feature": "lex_suspicious_token_count",
+        "feature_value": 5.0,
+        "shap_value": 0.11276348046477548,
+        "direction": "increases phishing score"
+      },
+      {
+        "feature": "lex_https",
+        "feature_value": 0.0,
+        "shap_value": 0.10316053009950013,
+        "direction": "increases phishing score"
+      },
+      {
+        "feature": "dom_https",
+        "feature_value": 0.0,
+        "shap_value": 0.0856067596663047,
+        "direction": "increases phishing score"
+      },
+      {
+        "feature": "lex_host_length",
+        "feature_value": 39.0,
+        "shap_value": 0.052513639769952866,
+        "direction": "increases phishing score"
+      },
+      {
+        "feature": "lex_hyphen_count",
+        "feature_value": 3.0,
+        "shap_value": 0.04490187634671447,
+        "direction": "increases phishing score"
+      },
+      {
+        "feature": "lex_special_char_count",
+        "feature_value": 9.0,
+        "shap_value": 0.040277992916985916,
+        "direction": "increases phishing score"
+      },
+      {
+        "feature": "lex_url_length",
+        "feature_value": 52.0,
+        "shap_value": 0.03097596071980252,
+        "direction": "increases phishing score"
+      },
+      {
+        "feature": "lex_path_length",
+        "feature_value": 6.0,
+        "shap_value": 0.023921729637821576,
+        "direction": "increases phishing score"
+      },
+      {
+        "feature": "dom_domain_length",
+        "feature_value": 7.0,
+        "shap_value": 0.011897171106338571,
+        "direction": "increases phishing score"
+      },
+      {
+        "feature": "lex_subdomain_count",
+        "feature_value": 1.0,
+        "shap_value": -0.007991909483082232,
+        "direction": "decreases phishing score"
+      }
+    ],
+    "interpretation_note": "Positive SHAP values push the structured model towards phishing class 1; negative values push it towards legitimate class 0. SHAP explains this branch, not the ground-truth status of the URL."
+  },
+  "complete_hybrid_explanation": {
+    "method": "Model-agnostic SHAP PermutationExplainer with Text masker",
+    "explained_output": "Final confidence-aware hybrid phishing risk score",
+    "base_value": 0.94006255,
+    "final_hybrid_risk_score": 0.99131059,
+    "top_url_token_contributions": [
+      {
+        "url_token": "http://",
+        "shap_value": 0.020067556888457884,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "com/",
+        "shap_value": 0.018847193309311405,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "login-",
+        "shap_value": 0.008973648418050728,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "login",
+        "shap_value": 0.003906790055006759,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "verify.",
+        "shap_value": -0.0022747472731533547,
+        "direction": "decreases final hybrid phishing risk"
+      },
+      {
+        "url_token": "secure-",
+        "shap_value": 0.0017137160455605426,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "example.",
+        "shap_value": 0.001543065314359271,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "account-",
+        "shap_value": -0.0015291889141178072,
+        "direction": "decreases final hybrid phishing risk"
+      }
+    ],
+    "all_token_contributions": [
+      {
+        "url_token": "http://",
+        "shap_value": 0.020067556888457884,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "com/",
+        "shap_value": 0.018847193309311405,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "login-",
+        "shap_value": 0.008973648418050728,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "login",
+        "shap_value": 0.003906790055006759,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "verify.",
+        "shap_value": -0.0022747472731533547,
+        "direction": "decreases final hybrid phishing risk"
+      },
+      {
+        "url_token": "secure-",
+        "shap_value": 0.0017137160455605426,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "example.",
+        "shap_value": 0.001543065314359271,
+        "direction": "increases final hybrid phishing risk"
+      },
+      {
+        "url_token": "account-",
+        "shap_value": -0.0015291889141178072,
+        "direction": "decreases final hybrid phishing risk"
+      }
+    ],
+    "shap_additivity_check": {
+      "base_plus_all_token_values": 0.99131059,
+      "model_output": 0.99131059,
+      "absolute_difference": 0.0
+    },
+    "evaluation_settings": {
+      "token_count": 8,
+      "max_evaluations": 85,
+      "permutation_runs": 5,
+      "dns_enabled": false
+    },
+    "interpretation_note": "These SHAP values explain how URL text segments influence the final hybrid risk score after both ML branches and the confidence-aware fusion function are executed. Positive values increase the final phishing risk relative to the masked-text baseline; negative values decrease it. This is a model-agnostic local explanation, not proof that a token is malicious. Multiple permutation runs improve stability, but explanations should still be checked across repeated executions."
+  },
+  "explanation_scope": "The URL-text and structured branches are explained separately, and a third model-agnostic SHAP explanation masks URL text segments and re-evaluates the complete two-branch predictor plus confidence-aware fusion. The complete-hybrid token values explain the final fused risk score; they are distinct from the branch-specific attribution scales."
+}

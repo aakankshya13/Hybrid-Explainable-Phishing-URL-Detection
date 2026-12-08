@@ -1,0 +1,69 @@
+{
+  "url": "https://www.google.com",
+  "explained_branch": "Extra Trees structured-feature branch",
+  "prediction": "LIKELY LEGITIMATE",
+  "domain_branch_score": 0.0761,
+  "shap_explanation": [
+    {
+      "feature": "lex_https",
+      "feature_value": 1.0,
+      "shap_value": -0.10409478595973183,
+      "direction": "decreases phishing score"
+    },
+    {
+      "feature": "dom_https",
+      "feature_value": 1.0,
+      "shap_value": -0.09009042626681388,
+      "direction": "decreases phishing score"
+    },
+    {
+      "feature": "lex_host_length",
+      "feature_value": 14.0,
+      "shap_value": -0.05427377425618491,
+      "direction": "decreases phishing score"
+    },
+    {
+      "feature": "lex_special_char_count",
+      "feature_value": 5.0,
+      "shap_value": -0.03109313126551441,
+      "direction": "decreases phishing score"
+    },
+    {
+      "feature": "lex_subdomain_count",
+      "feature_value": 1.0,
+      "shap_value": -0.0286874930274461,
+      "direction": "decreases phishing score"
+    },
+    {
+      "feature": "lex_url_length",
+      "feature_value": 22.0,
+      "shap_value": -0.026681656611936857,
+      "direction": "decreases phishing score"
+    },
+    {
+      "feature": "dom_subdomain_count",
+      "feature_value": 1.0,
+      "shap_value": -0.02549512200120056,
+      "direction": "decreases phishing score"
+    },
+    {
+      "feature": "lex_path_length",
+      "feature_value": 0.0,
+      "shap_value": -0.01928369277531522,
+      "direction": "decreases phishing score"
+    },
+    {
+      "feature": "lex_hyphen_count",
+      "feature_value": 0.0,
+      "shap_value": -0.018689018533177545,
+      "direction": "decreases phishing score"
+    },
+    {
+      "feature": "lex_digit_count",
+      "feature_value": 0.0,
+      "shap_value": -0.01573088354045975,
+      "direction": "decreases phishing score"
+    }
+  ],
+  "interpretation_note": "Positive SHAP values push the structured model towards phishing class 1. Negative values push it towards legitimate class 0. SHAP explains the model, not the ground-truth status of the URL."
+}

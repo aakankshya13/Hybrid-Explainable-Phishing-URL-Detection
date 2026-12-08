@@ -1,0 +1,39 @@
+HYBRID PHISHING DETECTION - ABLATION STUDY
+=======================================================
+
+Dataset: Cleaned PhiUSIIL
+Split: Domain-grouped holdout
+Classification threshold: 0.5
+
+Model: url_text_sgd
+Accuracy: 0.993627
+Precision: 1.000000
+Recall: 0.985072
+F1-score: 0.992480
+ROC-AUC: 0.997509
+F1 improvement vs URL-text: 0.000000
+
+Model: domain_extra_trees
+Accuracy: 0.979943
+Precision: 0.999059
+Recall: 0.953917
+F1-score: 0.975966
+ROC-AUC: 0.997990
+F1 improvement vs URL-text: -0.016514
+
+Model: simple_average
+Accuracy: 0.994885
+Precision: 0.999949
+Recall: 0.988067
+F1-score: 0.993973
+ROC-AUC: 0.998634
+F1 improvement vs URL-text: 0.001493
+
+Model: confidence_aware_fusion
+Accuracy: 0.994885
+Precision: 0.999949
+Recall: 0.988067
+F1-score: 0.993973
+ROC-AUC: 0.998612
+F1 improvement vs URL-text: 0.001493
+

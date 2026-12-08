@@ -1,0 +1,74 @@
+{
+  "url_text_sgd": {
+    "accuracy": 0.9926876348359259,
+    "precision": 1.0,
+    "recall": 0.9811552642359689,
+    "f1": 0.9904880066170388,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        26948,
+        0
+      ],
+      [
+        322,
+        16765
+      ]
+    ],
+    "roc_auc": 0.9970566854906348
+  },
+  "domain_extra_trees": {
+    "accuracy": 0.9882820483706143,
+    "precision": 0.998495878707659,
+    "recall": 0.9712647041610581,
+    "f1": 0.9846920612317551,
+    "false_positive_rate": 0.0009277126317351937,
+    "confusion_matrix": [
+      [
+        26923,
+        25
+      ],
+      [
+        491,
+        16596
+      ]
+    ],
+    "roc_auc": 0.9976997363395854
+  },
+  "simple_average": {
+    "accuracy": 0.9948904280685819,
+    "precision": 1.0,
+    "recall": 0.986832094574823,
+    "f1": 0.9933724115585142,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        26948,
+        0
+      ],
+      [
+        225,
+        16862
+      ]
+    ],
+    "roc_auc": 0.9983267445521209
+  },
+  "confidence_aware_fusion": {
+    "accuracy": 0.9948904280685819,
+    "precision": 1.0,
+    "recall": 0.986832094574823,
+    "f1": 0.9933724115585142,
+    "false_positive_rate": 0.0,
+    "confusion_matrix": [
+      [
+        26948,
+        0
+      ],
+      [
+        225,
+        16862
+      ]
+    ],
+    "roc_auc": 0.9982798936254411
+  }
+}
